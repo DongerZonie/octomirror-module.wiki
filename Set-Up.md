@@ -10,3 +10,25 @@
 3. Clone octomirror repo into your modules directory
 
 `git clone http://github.com/DongerZonie/octomirror-module`
+
+# Configuration
+
+You will need to add the module to your Magic Modules `config.js`
+
+`nano MAGIC_MIRROR_INSTALL_DIR/config/config.js`
+
+Add
+
+    {
+        module: "octomirror-module",
+        position: "middle_center",
+        config: {
+        url: "[Octoprint IP Address]",
+            api_key: "[Octoprint API Key]"
+        }
+    },
+
+into `modules: [
+...
+[HERE]
+]`
