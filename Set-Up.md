@@ -32,3 +32,5 @@ into `modules: [
 ...
 [HERE]
 ]`
+
+And change the url to the IP address of your instance of octoprint, as well as the api_key to the api key in octoprint. You can find this in Octoprints Options>Features>API, while you're there also enable Cross-Origin-Resorce-Sharing.
